@@ -48,7 +48,7 @@ This page accompanies the paper *Stokes Constants through Homotopy* [arXiv link 
 
 ## The swallowtail catastrophe
 
-**Description:** The diffraction integral of the swallowtail catastrophe, $\Psi = \sqrt{k/(2\pi \mathrm{i})} \int e^{\mathrm{i}k(t^5 + z t^3 + y t^2 + x t)}\,\mathrm{d}t$, with $x = y = 0.7$ and $z = -1$. The four saddle points of the reference integral all reach the four saddle points of the swallowtail, and the adjacency graph rearranges in three higher-order Stokes phenomena.
+**Description:** The diffraction integral of the swallowtail catastrophe, $\Psi = \sqrt{k/(2\pi \mathrm{i})} \int e^{\mathrm{i}k(x^5 + a_3 x^3 + a_2 x^2 + a_1 x)}\,\mathrm{d}x$, with $a_1 = a_2 = 0.7$ and $a_3 = -1$. The four saddle points of the reference integral all reach the four saddle points of the swallowtail, and the adjacency graph rearranges in three higher-order Stokes phenomena.
 
 **Referenced in:** Section V A / Figure 4
 
@@ -60,7 +60,7 @@ This page accompanies the paper *Stokes Constants through Homotopy* [arXiv link 
 
 ## The parabolic umbilic
 
-**Description:** The two-dimensional diffraction integral of the parabolic umbilic, with the exponent $u^2 v + v^4 + x u^2 + y v^2 + z u + w v$ for $x = 0.1$, $y = -0.1$, $z = 1$ and $w = 0$. Five of the six saddle points of the reference integral reach the parabolic umbilic, and the sixth flies off to infinity.
+**Description:** The two-dimensional diffraction integral of the parabolic umbilic, with the exponent $x_1^2 x_2 + x_2^4 + a_1 x_1^2 + a_2 x_2^2 + a_3 x_1 + a_4 x_2$ for $a_1 = 0.1$, $a_2 = -0.1$, $a_3 = 1$ and $a_4 = 0$. Five of the six saddle points of the reference integral reach the parabolic umbilic, and the sixth flies off to infinity.
 
 **Referenced in:** Section V B / Figure 5
 
@@ -104,7 +104,7 @@ This page accompanies the paper *Stokes Constants through Homotopy* [arXiv link 
 
 ## The mirror of CP²
 
-**Description:** The Landau–Ginzburg mirror of the complex projective plane, $\int e^{\mathrm{i}kf}\,\mathrm{d}x\,\mathrm{d}y$ with $f = x + y + 1/(xy)$, lifted to the polynomial exponent $P = x + y + w + s(wxy - 1)$ in four variables. Of the $81$ saddle points of the reference integral, $78$ fly off to infinity. The remaining three reach the saddle points $x = y = \omega$, with $\omega^3 = 1$, whose Borel singularities form an equilateral triangle. Through a sequence of higher-order Stokes phenomena, the homotopy builds the Stokes constants of magnitude $3$ between every pair from the constants $\pm 1$ of the reference integral.
+**Description:** The Landau–Ginzburg mirror of the complex projective plane, $\int e^{\mathrm{i}kf}\,\mathrm{d}x_1\,\mathrm{d}x_2$ with $f = x_1 + x_2 + 1/(x_1 x_2)$, lifted to the polynomial exponent $P = x_1 + x_2 + x_3 + x_4(x_3 x_1 x_2 - 1)$ in four variables. Of the $81$ saddle points of the reference integral, $78$ fly off to infinity. The remaining three reach the saddle points $x_1 = x_2 = \omega$, with $\omega^3 = 1$, whose Borel singularities form an equilateral triangle. Through a sequence of higher-order Stokes phenomena, the homotopy builds the Stokes constants of magnitude $3$ between every pair from the constants $\pm 1$ of the reference integral.
 
 **Referenced in:** Section V D / Figure 9
 
