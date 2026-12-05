@@ -1,5 +1,5 @@
 ---
-title: Additional Video Material - *Stokes Constants through Homotopy*
+title: Additional Video Material - *A Farewell to Series: Computing Stokes Constants by Homotopy*
 author: Inês Aniceto, Job Feldbrugge and Christopher J. Howls
 header-includes:
   - |
@@ -16,7 +16,7 @@ include-before:
     ```
 ---
 
-This page accompanies the paper *Stokes Constants through Homotopy* [arXiv link to follow]. Three of its animations illustrate the theory: the higher-order Stokes phenomenon of Figure 1, the rotation of the steepest descent manifolds of Figure 3, and the Stokes transition in the complex plane of Figure 7, for the Stokes constants $1$ and $2$. The others follow the homotopy continuation of the Stokes constants for the examples of Section V, Figures 4, 5, 6, 9, 11 and 12 of the paper.
+This page accompanies the paper *A Farewell to Series: Computing Stokes Constants by Homotopy* [arXiv link to follow]. Three of its animations illustrate the theory: the higher-order Stokes phenomenon of Figure 1, the rotation of the steepest descent manifolds of Figure 3, and the Stokes transition in the complex plane of Figure 7, for the Stokes constants $1$ and $2$. The others follow the homotopy continuation of the Stokes constants for the examples of Section V, Figures 4, 5, 6, 9, 11 and 12 of the paper.
 
 ---
 

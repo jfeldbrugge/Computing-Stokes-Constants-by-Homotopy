@@ -1,6 +1,6 @@
-# Stokes constants through homotopy
+# A Farewell to Series: Computing Stokes Constants by Homotopy
 
-Animations accompanying the paper *Stokes Constants through Homotopy* (Aniceto, Feldbrugge and Howls).
+Animations accompanying the paper *A Farewell to Series: Computing Stokes Constants by Homotopy* (Aniceto, Feldbrugge and Howls).
 
-See the page https://jfeldbrugge.github.io/Stokes-Constants-through-Homotopy/
+See the page https://jfeldbrugge.github.io/Computing-Stokes-Constants-by-Homotopy/
 
