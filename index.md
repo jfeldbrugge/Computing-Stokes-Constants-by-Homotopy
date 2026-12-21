@@ -1,5 +1,5 @@
 ---
-title: Additional Video Material - *A Farewell to Series: Computing Stokes Constants by Homotopy*
+title: "Additional Video Material - *A Farewell to Series: Computing Stokes Constants by Homotopy*"
 author: Inês Aniceto, Job Feldbrugge and Christopher J. Howls
 header-includes:
   - |
@@ -16,7 +16,7 @@ include-before:
     ```
 ---
 
-This page accompanies the paper *A Farewell to Series: Computing Stokes Constants by Homotopy* [arXiv link to follow]. Three of its animations illustrate the theory: the higher-order Stokes phenomenon of Figure 1, the rotation of the steepest descent manifolds of Figure 3, and the Stokes transition in the complex plane of Figure 7, for the Stokes constants $1$ and $2$. The others follow the homotopy continuation of the Stokes constants for the examples of Section V, Figures 4, 5, 6, 9, 11 and 12 of the paper.
+This page accompanies the paper [*A Farewell to Series: Computing Stokes Constants by Homotopy*](https://arxiv.org/abs/2612.30978) (arXiv:2612.30978). Three of its animations illustrate the theory: the higher-order Stokes phenomenon of Figure 1, the rotation of the steepest descent manifolds of Figure 2, and the Stokes transition in the complex plane of Figure 6, for the Stokes constants $1$ and $2$. The others follow the homotopy continuation of the Stokes constants for the examples of Section 5, Figures 3, 4, 5, 7, 9 and 10 of the paper.
 
 ---
 
@@ -24,7 +24,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The sketch of Figure 1 in motion. Three Borel singularities, with their branch cuts (grey zigzag lines) and the labels of the Riemann sheets the cuts connect, move through the Borel plane. At first, the three saddle points see each other (red lines). The singularity of saddle point $1$ then moves down, while those of saddle points $2$ and $3$ move up, until the three line up. At this higher-order Stokes phenomenon, the branch cut of saddle point $1$ moves in between the branch points of $2$ and $3$. Saddle point $1$ then obscures their vision, and $2$ and $3$ no longer see each other.
 
-**Referenced in:** Section II B / Figure 1
+**Referenced in:** Section 2(b) / Figure 1
 
 **Animation:** [HigherOrderStokes.mp4](figures/HigherOrderStokes.mp4)
 
@@ -34,9 +34,9 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 ## Rotating around the origin
 
-**Description:** The left panel of Figure 3 in motion. For the integral $\int e^{-k(x^6/6 - x)}\,\mathrm{d}x$, the steepest descent manifolds (solid) and ascent manifolds (dashed) of the five saddle points rotate as the phase of $k = -\mathrm{i}\,e^{\mathrm{i}\pi\alpha}$ runs once around the origin, from $\alpha = 0$ to $2$. The background shows $\mathrm{Re}[-k f]$, red where the integrand grows and blue where it decays, so the steepest descent manifolds run into the blue regions. The steepest descent manifold of the saddle point $x_j$ runs into $x_l$ when $k(f_l - f_j)$ is real and positive, at a Stokes line. The manifold then flashes red, and the edge between $x_j$ and $x_l$ appears in the Borel plane on the right. By symmetry, the Stokes lines arrive in pairs. After one rotation, every pair of saddle points has seen each other, and the adjacency graph is complete.
+**Description:** The left panel of Figure 2 in motion. For the integral $\int e^{-k(x^6/6 - x)}\,\mathrm{d}x$, the steepest descent manifolds (solid) and ascent manifolds (dashed) of the five saddle points rotate as the phase of $k = -\mathrm{i}\,e^{\mathrm{i}\pi\alpha}$ runs once around the origin, from $\alpha = 0$ to $2$. The background shows $\mathrm{Re}[-k f]$, red where the integrand grows and blue where it decays, so the steepest descent manifolds run into the blue regions. The steepest descent manifold of the saddle point $x_j$ runs into $x_l$ when $k(f_l - f_j)$ is real and positive, at a Stokes line. The manifold then flashes red, and the edge between $x_j$ and $x_l$ appears in the Borel plane on the right. By symmetry, the Stokes lines arrive in pairs. After one rotation, every pair of saddle points has seen each other, and the adjacency graph is complete.
 
-**Referenced in:** Section III A / Figure 3
+**Referenced in:** Section 3(a) / Figure 2
 
 **Animation:** [RotatingK.mp4](figures/RotatingK.mp4)
 
@@ -50,7 +50,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The diffraction integral of the swallowtail catastrophe, $\Psi = \sqrt{k/(2\pi \mathrm{i})} \int e^{\mathrm{i}k(x^5 + a_3 x^3 + a_2 x^2 + a_1 x)}\,\mathrm{d}x$, with $a_1 = a_2 = 0.7$ and $a_3 = -1$. The four saddle points of the reference integral all reach the four saddle points of the swallowtail, and the adjacency graph rearranges in three higher-order Stokes phenomena.
 
-**Referenced in:** Section V A / Figure 4
+**Referenced in:** Section 5(a) / Figure 3
 
 **Animation:** [Swallowtail.mp4](figures/Swallowtail.mp4)
 
@@ -62,7 +62,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The two-dimensional diffraction integral of the parabolic umbilic, with the exponent $x_1^2 x_2 + x_2^4 + a_1 x_1^2 + a_2 x_2^2 + a_3 x_1 + a_4 x_2$ for $a_1 = 0.1$, $a_2 = -0.1$, $a_3 = 1$ and $a_4 = 0$. Five of the six saddle points of the reference integral reach the parabolic umbilic, and the sixth flies off to infinity.
 
-**Referenced in:** Section V B / Figure 5
+**Referenced in:** Section 5(b) / Figure 4
 
 **Animation:** [Parabolic.mp4](figures/Parabolic.mp4)
 
@@ -74,7 +74,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The Hankel function of order one, $\int_0^\infty e^{\mathrm{i}k(x + 1/x)}\,\mathrm{d}x$, lifted to the polynomial exponent $(1 + x_1^2)\,x_2 + x_3(x_2 x_1 - 1)$. Two of the eight saddle points of the reference integral reach the saddle points $x = \pm 1$, with the Borel singularities $t_1 = 2\mathrm{i}$ and $t_2 = -2\mathrm{i}$. Near $\lambda \approx 0.83$, two escaping saddle points cross the segment between the survivors at the same moment, at opposite points, and the Stokes constant jumps from $0$ to $2$.
 
-**Referenced in:** Section V C / Figure 6
+**Referenced in:** Section 5(c) / Figure 5
 
 **Animation:** [Hankel.mp4](figures/Hankel.mp4)
 
@@ -84,7 +84,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 ## The Stokes transition in the complex plane
 
-**Description:** What does a Stokes constant do to an integral? These two animations rotate the phase of $k$ across the Stokes line $\arg k = -\pi/2$ and follow the integration contour $\mathcal{C}$ in the complex $x$-plane, in the style of Figure 7 of the paper. Both exponents have the saddle points $x_1 = -1$ and $x_2 = 1$. The background shows $\mathrm{Re}[\mathrm{i}kf]$, red where the integrand grows and blue where it decays, as in the rotation animation above. The red curves, with arrows, show the contour as a sum of steepest descent manifolds $\mathcal{J}_j$, a double line marks a manifold counted twice, the grey curve the irrelevant manifold of $x_1$, and the dashed curves the steepest ascent manifolds. Before the Stokes line, the contour equals $\mathcal{J}_2$ and $x_1$ stays irrelevant. On the line, the steepest descent manifold of $x_2$ runs into $x_1$. Beyond it, $x_1$ turns relevant with a multiplicity equal to the magnitude of the Stokes constant. The animation finds this multiplicity in every frame from the valleys in which the ends of the oriented manifolds lie, with every manifold oriented as the continuation of its asymptotic series demands.
+**Description:** What does a Stokes constant do to an integral? These two animations rotate the phase of $k$ across the Stokes line $\arg k = -\pi/2$ and follow the integration contour $\mathcal{C}$ in the complex $x$-plane, in the style of Figure 6 of the paper. Both exponents have the saddle points $x_1 = -1$ and $x_2 = 1$. The background shows $\mathrm{Re}[\mathrm{i}kf]$, red where the integrand grows and blue where it decays, as in the rotation animation above. The red curves, with arrows, show the contour as a sum of steepest descent manifolds $\mathcal{J}_j$, a double line marks a manifold counted twice, the grey curve the irrelevant manifold of $x_1$, and the dashed curves the steepest ascent manifolds. Before the Stokes line, the contour equals $\mathcal{J}_2$ and $x_1$ stays irrelevant. On the line, the steepest descent manifold of $x_2$ runs into $x_1$. Beyond it, $x_1$ turns relevant with a multiplicity equal to the magnitude of the Stokes constant. The animation finds this multiplicity in every frame from the valleys in which the ends of the oriented manifolds lie, with every manifold oriented as the continuation of its asymptotic series demands.
 
 **Stokes constant 1.** For the cubic exponent $f = x - x^3/3$, the integral of the Airy type, the steepest descent manifold of $x_2$ runs into $x_1$ along a single path, and the contour becomes $\mathcal{C} = \mathcal{J}_2 - \mathcal{J}_1$. The sign follows the orientation of $\mathcal{J}_1$, and the magnitude $1$ is the Stokes constant. For a polynomial exponent in one variable, at most one steepest descent path joins two saddle points when no third critical value lies on the segment between them, and then $|K_{jl}| \leq 1$.
 
@@ -94,7 +94,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Stokes constant 2.** For the Hankel function, $f = x + 1/x$, the steepest descent manifold of $x_2$ runs into $x_1$ along both halves of the unit circle, on either side of the pole at $x = 0$, and the contour becomes $\mathcal{C} = \mathcal{J}_2 + 2\mathcal{J}_1$. The pole keeps the two paths from cancelling.
 
-**Referenced in:** Section V C / Figure 7
+**Referenced in:** Section 5(c) / Figure 6
 
 **Animation:** [StokesTransition_K2.mp4](figures/StokesTransition_K2.mp4)
 
@@ -106,7 +106,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The Landau–Ginzburg mirror of the complex projective plane, $\int e^{\mathrm{i}kf}\,\mathrm{d}x_1\,\mathrm{d}x_2$ with $f = x_1 + x_2 + 1/(x_1 x_2)$, lifted to the polynomial exponent $P = x_1 + x_2 + x_3 + x_4(x_3 x_1 x_2 - 1)$ in four variables. Of the $81$ saddle points of the reference integral, $78$ fly off to infinity. The remaining three reach the saddle points $x_1 = x_2 = \omega$, with $\omega^3 = 1$, whose Borel singularities form an equilateral triangle. Through a sequence of higher-order Stokes phenomena, the homotopy builds the Stokes constants of magnitude $3$ between every pair from the constants $\pm 1$ of the reference integral.
 
-**Referenced in:** Section V D / Figure 9
+**Referenced in:** Section 5(d) / Figure 7
 
 **Animation:** [CP2.mp4](figures/CP2.mp4)
 
@@ -118,7 +118,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The Kirchhoff–Fresnel integral of a one-dimensional Lorentzian lens, with the rational exponent $f = (x - y)^2/2 + \beta/(1 + x^2)$ for $y = \beta = 1$, lifted to a polynomial exponent in three variables. Of the $48$ saddle points of the reference integral, $43$ fly off to infinity. Along the way, higher-order Stokes phenomena build Stokes constants of magnitude $2$, which the reference integral lacks.
 
-**Referenced in:** Section V E / Figure 11
+**Referenced in:** Section 5(e) / Figure 9
 
 **Animation:** [1DLens.mp4](figures/1DLens.mp4)
 
@@ -130,7 +130,7 @@ This page accompanies the paper *A Farewell to Series: Computing Stokes Constant
 
 **Description:** The two-dimensional Lorentzian lens, $f = |\boldsymbol{x} - \boldsymbol{y}|^2/2 + \beta/(1 + x_1^2 + 2x_2^2)$ for $\boldsymbol{y} = (1, 1)$ and $\beta = 1$, lifted to a polynomial exponent in four variables. Of the $192$ saddle points of the reference integral, $9$ survive. Of their $36$ pairs, $31$ end up adjacent, and $7$ carry Stokes constants $\pm 2$.
 
-**Referenced in:** Section V E / Figure 12
+**Referenced in:** Section 5(e) / Figure 10
 
 **Animation:** [2DLens.mp4](figures/2DLens.mp4)
 
